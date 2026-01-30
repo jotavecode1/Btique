@@ -1,0 +1,7 @@
+{
+  "name": "BoutiqueConnect - Smart Local Fashion Manager",
+  "description": "A tailored SaaS for small-city clothing stores featuring AI-powered inventory descriptions, style suggestions for local customers, and marketing automation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
